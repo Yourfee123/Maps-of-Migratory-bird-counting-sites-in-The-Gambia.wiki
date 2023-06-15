@@ -1,0 +1,1 @@
+This is a joint researc project by Wattenmeer National park and the Gambia Deparkment of Wildlife.
